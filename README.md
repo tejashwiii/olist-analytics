@@ -2,7 +2,7 @@
 
 An end-to-end product analytics project on ~96,000 real orders from Olist, a Brazilian e-commerce marketplace: SQL feature building, exploratory analysis, statistical inference, a predictive model on a time split, an A/B test design, and a live dashboard.
 
-**Live dashboard:** [link to be added](https://YOUR-APP.streamlit.app) · **Executive memo:** [memo.md](memo.md)
+**Live dashboard:** [open the app](https://olist-analytics-8mxujxvemzsqygu2wyj6ej.streamlit.app/) · **Executive memo:** [memo.md](memo.md)
 
 ## The business question
 Which factors drive 1–2 star reviews, and can we identify at-risk orders **at the moment of delivery**, before the customer writes the review? The stakeholder is the head of customer experience; the success metric is the **bad review rate** (share of reviews scoring 1 or 2). See [problem_statement.md](problem_statement.md).
@@ -43,7 +43,7 @@ olist-analytics/
 
 ## How to run
 ```bash
-git clone https://github.com/YOUR-USERNAME/olist-analytics.git
+git clone https://github.com/tejashwiii/olist-analytics.git
 cd olist-analytics
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
